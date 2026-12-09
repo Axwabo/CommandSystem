@@ -5,6 +5,7 @@ using Axwabo.CommandSystem.Attributes;
 using Axwabo.CommandSystem.Commands;
 using Axwabo.CommandSystem.Extensions;
 using Axwabo.CommandSystem.Permissions;
+using InventorySystem.Items;
 
 namespace Axwabo.CommandSystem.Example;
 

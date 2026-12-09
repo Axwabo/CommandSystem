@@ -7,6 +7,7 @@ using Axwabo.CommandSystem.Commands;
 using Axwabo.CommandSystem.Extensions;
 using Axwabo.CommandSystem.Permissions;
 using Axwabo.Helpers;
+using InventorySystem.Items;
 
 namespace Axwabo.CommandSystem.Example.Container;
 
