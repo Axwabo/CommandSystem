@@ -18,7 +18,6 @@
         <Reference Include="Northwood.SCPSL" Publicize="true" />
         <Reference Include="Axwabo.Helpers" />
         <Reference Include="CommandSystem.Core" />
-        <Reference Include="LabApi" />
         <Reference Include="Mirror" />
         <Reference Include="Pooling" />
         <Reference Include="UnityEngine.CoreModule" />

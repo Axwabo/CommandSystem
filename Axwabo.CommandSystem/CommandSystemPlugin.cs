@@ -3,6 +3,7 @@ using Axwabo.CommandSystem.Registration;
 using Axwabo.CommandSystem.RemoteAdminExtensions.Commands;
 using HarmonyLib;
 using LabApi.Events.Handlers;
+using LabApi.Features;
 using LabApi.Loader;
 using LabApi.Loader.Features.Plugins;
 
@@ -16,8 +17,7 @@ public sealed class CommandSystemPlugin : Plugin<CommandSystemConfig>
     public override string Name => "Axwabo.CommandSystem";
     public override string Description => "Adds a sophisticated command system to the game.";
     public override string Author => "Axwabo";
-    public override Version Version => GetType().Assembly.GetName().Version;
-    public override Version RequiredApiVersion { get; } = new(1, 1, 1);
+    public override Version RequiredApiVersion { get; } = new(LabApiProperties.CompiledVersion);
     public override bool IsTransparent => true;
 
     /// <summary>Gets the plugin's config directory.</summary>

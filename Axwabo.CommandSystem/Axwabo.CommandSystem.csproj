@@ -21,7 +21,6 @@
         <Reference Include="Axwabo.Helpers" />
         <Reference Include="CommandSystem.Core" />
         <Reference Include="DigitalDust" />
-        <Reference Include="LabApi" />
         <Reference Include="Mirror" />
         <Reference Include="Pooling" />
         <Reference Include="UnityEngine.CoreModule" />
